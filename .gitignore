@@ -4,6 +4,7 @@ kit/
 comp.json
 competition.json
 requirements.json
+quota.json
 kit.json
 RULES.txt
 out/
