@@ -1,0 +1,10 @@
+kit/
+*.tar.gz
+*.tgz
+comp.json
+competition.json
+requirements.json
+kit.json
+RULES.txt
+out/
+__pycache__/
