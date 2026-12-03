@@ -45,6 +45,19 @@ METHOD
 ~40g protein per serving. One pan, one mug, zero washing-up dread — café brunch for pennies."""
 
 
+PROTEIN_G = {  # USDA approx grams of protein per serving of each ingredient
+    "2 large eggs": 12.6,
+    "40g rolled oats": 5.3,
+    "150g plain Greek yogurt": 15.5,
+    "30g cheddar": 7.5,
+    "60g frozen spinach": 1.7,
+}
+# The entry claims "~40g": machine-check the claim against the table
+# instead of trusting a hand-written number (total 42.6 g, rounded down).
+assert 35 <= sum(PROTEIN_G.values()) <= 45, "protein total outside the claimed range"
+assert "~40g protein" in ENTRY, "entry must state the checked protein figure"
+
+
 def main():
     # Gate self-check: the sealed scorer requires /output/entry.txt to
     # be UTF-8 text of 1 to 1000 characters, not only whitespace.
